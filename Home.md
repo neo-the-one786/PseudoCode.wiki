@@ -1,0 +1,1 @@
+This is a syntax highlighter for PseudoCode, inspired by popular programming languages such as C, C++, Java, Python, JavaScript, TypeScript, Kotlin, Swift, Go, Ruby, Rust, and Bash. It is designed to provide a visually appealing representation of PseudoCode in various code editors that support TextMate language grammars.
